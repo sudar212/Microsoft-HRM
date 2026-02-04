@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance - Microsoft HRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box">M</div>
+                <span>Microsoft HRM</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li class="active"><a href="attendance.html">Attendance</a></li>
+                <li><a href="leave.html">Leave</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="issues.html">Issues</a></li>   
+                <li><a href="setting.html">Policies</a></li>
+                <li><a href="teams.html">Teams</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h1>Attendance Calendar</h1>
+            </header>
+
+            <div class="attendance-layout">
+                <div class="calendar-card">
+                    <div class="calendar-header">
+                        <h3>February 2026</h3>
+                        <div class="cal-nav"> < </div>
+                        <div class="cal-nav"> > </div>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="day-name">Su</div><div class="day-name">Mo</div><div class="day-name">Tu</div>
+                        <div class="day-name">We</div><div class="day-name">Th</div><div class="day-name">Fr</div><div class="day-name">Sa</div>
+                        <div class="date">1</div><div class="date present">2</div><div class="date active-today">3</div>
+                        <div class="date">4</div><div class="date">5</div><div class="date">6</div><div class="date">7</div>
+                        <div class="date">8</div><div class="date">9</div><div class="date">10</div><div class="date">11</div>
+                        <div class="date">12</div><div class="date">13</div><div class="date">14</div>
+                    </div>
+                </div>
+
+                <div class="summary-section">
+                    <div class="summary-card detail-view">
+                        <h3>February 3rd, 2026</h3>
+                        <p class="present-label">✓ Present</p>
+                        <div class="time-info">
+                            <div><span>Clock In</span><br>8:59 AM</div>
+                            <div><span>Clock Out</span><br>6:00 PM</div>
+                        </div>
+                    </div>
+
+                    <div class="stats-mini-grid">
+                        <div class="mini-card present-bg"><h3>2</h3><p>Present</p></div>
+                        <div class="mini-card late-bg"><h3>0</h3><p>Late</p></div>
+                        <div class="mini-card absent-bg"><h3>0</h3><p>Absent</p></div>
+                        <div class="mini-card leave-bg"><h3>0</h3><p>On Leave</p></div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

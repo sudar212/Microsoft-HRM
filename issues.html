@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Issues - Microsoft HRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header"><div class="logo-box">M</div><span>Microsoft HRM</span></div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="leave.html">Leave</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li class="active"><a href="issues.html">Issues</a></li>
+                <li><a href="policies.html">Policies</a></li>
+                <li><a href="teams.html">Teams</a></li>
+            </ul>
+        </nav>
+        <main class="main-content">
+            <header class="content-header"><h1>Support Issues</h1></header>
+            <div class="stat-card">
+                <h3>Report a Technical Issue</h3>
+                <form class="issue-form">
+                    <div class="input-group">
+                        <label>Issue Subject</label>
+                        <input type="text" placeholder="e.g. Laptop not working">
+                    </div>
+                    <div class="input-group">
+                        <label>Priority</label>
+                        <select class="styled-input">
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>Description</label>
+                        <textarea placeholder="Explain your problem..."></textarea>
+                    </div>
+                    <button type="button" class="action-btn">Submit Ticket</button>
+                </form>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

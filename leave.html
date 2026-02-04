@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Management - Microsoft HRM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box">M</div>
+                <span>Microsoft HRM</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li class="active"><a href="leave.html">Leave</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="issues.html">Issues</a></li>
+                <li><a href="setting.html">Policies</a></li>
+                <li><a href="teams.html">Teams</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="content-header">
+                <div>
+                    <h1>Leave Management</h1>
+                    <p>Request time off and track your leave balance.</p>
+                </div>
+                <button class="new-leave-btn">+ New Leave Request</button>
+            </header>
+
+            <div class="leave-table-container">
+                <table class="leave-table">
+                    <thead>
+                        <tr>
+                            <th>Dates</th>
+                            <th>Type</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="4" class="no-data">
+                                <div class="empty-icon">📂</div>
+                                No leave requests found.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
